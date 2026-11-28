@@ -40,7 +40,7 @@ Computer Science graduate student and **HPC-AI Fellow at C-DAC ACTS** focused on
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/NarendraKadam1801/param-rudra-hpc-benchmark">PARAM-Rudra Hybrid HPC Benchmark</a></h4>
+      <h4>⚡ <a href="https://github.com/NarendraKadam1801/param-rudra-hpc-benchmark">CPP-Matrix-Multiplication-Benchmark</a></h4>
       <sub><code>C++</code> • <code>MPI</code> • <code>OpenMP</code> • <code>Slurm</code></sub>
       <p>4-stage parallel matrix multiplication benchmark evaluating <strong>Serial, OpenMP, Pure MPI, and Hybrid MPI+OpenMP</strong> scaling across multi-node compute infrastructure on C-DAC's PARAM-Rudra supercomputer.</p>
     </td>
